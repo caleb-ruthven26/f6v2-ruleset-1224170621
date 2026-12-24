@@ -1,1 +1,1 @@
-Synthetic fixture.
+Synthetic fixture. Second baseline commit.
